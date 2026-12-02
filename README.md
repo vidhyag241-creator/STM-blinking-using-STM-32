@@ -318,7 +318,8 @@ void assert_failed(uint8_t *file, uint32_t line)
 #endif /* USE_FULL_ASSERT */
 ~~~
 ## Circuit Diagram
-<img width="762" height="637" alt="image" src="https://github.com/user-attachments/assets/ba37c11d-4d2b-470f-b380-0f8f63ad743e" />
+
+<img width="420" height="761" alt="image" src="https://github.com/user-attachments/assets/f35ab9e9-a64b-4b4c-8e65-0c4fb73ba9a4" />
 
 ## Result
 
